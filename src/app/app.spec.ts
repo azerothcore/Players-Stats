@@ -23,6 +23,18 @@ describe('App', () => {
     expect(compiled.querySelector('h1')?.textContent).toContain('Players Stats');
   });
 
+  it('should link to the repository in the footer', async () => {
+    const fixture = TestBed.createComponent(App);
+    await fixture.whenStable();
+    const compiled = fixture.nativeElement as HTMLElement;
+    const link = compiled.querySelector<HTMLAnchorElement>(
+      'footer a[href="https://github.com/azerothcore/Players-Stats"]',
+    );
+    expect(link?.textContent?.trim()).toBe('GitHub');
+    expect(link?.target).toBe('_blank');
+    expect(link?.rel).toBe('noopener noreferrer');
+  });
+
   it('should default isPlayerPage to false', () => {
     const fixture = TestBed.createComponent(App);
     expect(fixture.componentInstance.isPlayerPage()).toBe(false);
