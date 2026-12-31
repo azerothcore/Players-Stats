@@ -1,5 +1,25 @@
 # Players Stats
 
+**[Live Demo](https://chromiecraft.com/en/players-stats/)**
+
+## Screenshots
+
+These show the players of [ChromieCraft](https://chromiecraft.com/).
+
+Players ranked by achievement points:
+
+![Players list on desktop, with race, class, level and achievement points](docs/screenshots/players-desktop.png)
+
+Summary of a single player:
+
+![Player summary with the recent achievements and the progress in each category](docs/screenshots/player-summary-desktop.png)
+
+Players list on a phone:
+
+<img src="docs/screenshots/players-phone.png" alt="Players list on a phone screen" width="300" />
+
+## About
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.6.
 
 ## Development server
